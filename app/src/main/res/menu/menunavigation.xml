@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/harnina"
+        android:icon="@android:drawable/btn_star_big_off"
+        android:title="@string/harnina" />
+    <item
+        android:id="@+id/suareznav"
+        android:icon="@android:drawable/star_big_off"
+        android:title="@string/figueroa" />
+</menu>

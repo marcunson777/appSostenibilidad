@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/grisVerdoso"
+    tools:context=".arroyoHarnina">
+
+    <!-- Toolbar superior -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar4"
+        android:layout_width="0dp"
+        android:layout_height="64dp"
+        android:background="@color/verdeOscuro"
+        android:minHeight="?attr/actionBarSize"
+        android:theme="?attr/actionBarTheme"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:menu="@menu/menu1"
+        android:elevation="4dp" />
+
+    <!-- RecyclerView de sensores -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/sensorRecycler"
+        android:layout_width="430dp"
+        android:layout_height="599dp"
+        android:clipToPadding="false"
+        android:paddingStart="16dp"
+        android:paddingTop="16dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="16dp"
+        app:layout_constraintBottom_toTopOf="@id/navHarninaPantalla"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar4" />
+
+    <!-- Bottom Navigation -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/navHarninaPantalla"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@color/verdeOscuro"
+        app:itemBackground="@android:color/transparent"
+        app:itemIconTint="@color/black"
+        app:itemRippleColor="@android:color/transparent"
+        app:itemTextColor="@color/black"
+        app:menu="@menu/menu_navigationback_harnina"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:elevation="8dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

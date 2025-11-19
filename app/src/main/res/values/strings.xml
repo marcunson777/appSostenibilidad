@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">proyectoSostenibilidad</string>
+    <string name="primerTexto">¡Bienvenidos a Agrosensex!</string>
+    <string name="textoBarra">Cargando sensores...</string>
+    <string name="harnina">Arroyo Harnina</string>
+    <string name="figueroa">Suárez Figueroa</string>
+    <string name="inicio">Cargando sensores...</string>
+    <string name="paginaInicio">Inicio</string>
+    <string name="huerto">Acerca del huerto</string>
+    <string name="configuracion">Configuración</string>
+    <string name="informacion">Información</string>
+    <string name="volver">Volver</string>
+    <string name="imagen">imagen</string>
+    <string name="infoharnina">Somos IES Arroyo Harnina</string>
+    <string name="infoharnina2">Nombre: IES Arroyo Harnina</string>
+    <string name="infoharnina3">Dirección: Calle Coria, 11, Almendralejo (Badajoz)</string>
+    <string name="infoharnina4">CP 06200</string>
+    <string name="infoharnina5">Nombre: IES Arroyo Harnina</string>
+    <string name="infoharnina6">Teléfono: 924 01 77 78</string>
+    <string name="infoharnina7">Email: ies.arroyoharnina@edu.juntaex.es</string>
+    <string name="infoharnina8">Código del centro: 06006887</string>
+    <string name="infoharnina9">Horario lectivo: de 08:10 a 14:10</string>
+    <string name="fondo">fondo</string>
+    <string name="infosuarez">IES Suárez de Figueroa</string>
+    <string name="infosuarez2">Dirección: Convento del Rosario, Av. Fuente del Maestre, 78, 06300 Zafra, Badajoz</string>
+    <string name="infosuarez3">Teléfono: 924 01 68 27</string>
+    <string name="infosuarez4">Email: ies.suarezdefigueroa@edu.juntaex.es</string>
+    <string name="infosuarez5">Código del centro: 06002146</string>
+    <string name="infosuarez6">Horario lectivo: de 08:10 a 14:10</string>
+
+</resources>
