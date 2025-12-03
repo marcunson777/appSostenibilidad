@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
@@ -8,36 +9,33 @@
     android:background="@color/grisVerdoso"
     tools:context=".arroyoHarnina">
 
-    <!-- Toolbar superior -->
-    <androidx.appcompat.widget.Toolbar
-        android:id="@+id/toolbar4"
+    <TextView
+        android:id="@+id/textView11"
         android:layout_width="0dp"
-        android:layout_height="64dp"
-        android:background="@color/verdeOscuro"
-        android:minHeight="?attr/actionBarSize"
-        android:theme="?attr/actionBarTheme"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_height="wrap_content"
+        android:background="@color/app_verdeOscuro"
+        android:text="IES ARROYO HARNINA"
+        android:textAlignment="center"
+        android:textColor="@color/app_black"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:padding="12dp"
         app:layout_constraintTop_toTopOf="parent"
-        app:menu="@menu/menu1"
-        android:elevation="4dp" />
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
 
-    <!-- RecyclerView de sensores -->
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/sensorRecycler"
-        android:layout_width="430dp"
-        android:layout_height="599dp"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
         android:clipToPadding="false"
-        android:paddingStart="16dp"
-        android:paddingTop="16dp"
-        android:paddingEnd="16dp"
-        android:paddingBottom="16dp"
+        android:padding="16dp"
+        android:scrollbars="vertical"
+        app:layout_constraintTop_toBottomOf="@id/textView11"
         app:layout_constraintBottom_toTopOf="@id/navHarninaPantalla"
-        app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/toolbar4" />
+        app:layout_constraintEnd_toEndOf="parent"/>
 
-    <!-- Bottom Navigation -->
     <com.google.android.material.bottomnavigation.BottomNavigationView
         android:id="@+id/navHarninaPantalla"
         android:layout_width="0dp"
@@ -51,6 +49,5 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintBottom_toBottomOf="parent"
-        android:elevation="8dp" />
-
+        android:elevation="8dp"/>
 </androidx.constraintlayout.widget.ConstraintLayout>

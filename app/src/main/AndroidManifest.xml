@@ -8,12 +8,24 @@
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
-        android:icon="@mipmap/ic_launcher"
+        android:icon="@mipmap/logo"
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.ProyectoSostenibilidad"
         android:usesCleartextTraffic="true">
+        <activity
+            android:name=".suarez_estacion"
+            android:exported="false" />
+        <activity
+            android:name=".info"
+            android:exported="false" />
+        <activity
+            android:name=".huerto"
+            android:exported="false" />
+        <activity
+            android:name=".estacionmeteo"
+            android:exported="false" />
         <activity
             android:name=".suarez_info"
             android:exported="false" />

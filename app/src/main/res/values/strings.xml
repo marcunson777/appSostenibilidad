@@ -27,5 +27,23 @@
     <string name="infosuarez4">Email: ies.suarezdefigueroa@edu.juntaex.es</string>
     <string name="infosuarez5">Código del centro: 06002146</string>
     <string name="infosuarez6">Horario lectivo: de 08:10 a 14:10</string>
+    <string name="sobre_nosotros">Sobre nosotros</string>
+    <string name="gracias_por_su_espera">¡Gracias por su espera!</string>
+    <string name="se_ha_desarrollado_una_aplicaci_n_que_re_ne_informaci_n_de_los_proyectos_agrosensex_ies_arroyo_harnina_y_meteohuerto_ies_su_rez_de_figueroa_con_el_objetivo_de_centralizar_los_datos_recolectados_en_los_huertos_escolares_e_invernaderos_para_realizar_estudios_y_an_lisis_pr_cticos_sobre_agricultura_sostenible_y_gesti_n_tecnol_gica_de_cultivos_cursos_involucrados_fp_de_jardiner_a_encargados_del_cuidado_del_huerto_control_de_cultivos_y_aplicaci_n_de_t_cnicas_de_jardiner_a_sostenible_fp_de_dam_desarrollo_de_aplicaciones_multiplataforma_responsables_del_desarrollo_y_mantenimiento_de_la_aplicaci_n_gesti_n_de_bases_de_datos_an_lisis_de_los_datos_de_sensores_y_creaci_n_de_herramientas_para_la_monitorizaci_n_de_cultivos_objetivos_del_proyecto_centralizar_datos_de_los_huertos_y_sensores_temperatura_humedad_riego_calidad_del_suelo_entre_otros_realizar_estudios_y_an_lisis_que_permitan_optimizar_recursos_como_agua_y_fertilizantes_fomentar_la_sostenibilidad_ambiental_mediante_t_cnicas_de_cultivo_eficientes_y_tecnol_gicamente_apoyadas_integrar_formaci_n_pr_ctica_y_tecnol_gica_entre_los_estudiantes_de_jardiner_a_y_desarrollo_de_aplicaciones">Se ha desarrollado una aplicación que reúne información de los proyectos “AgroSensEx” (IES Arroyo Harnina) y “MeteoHuerto” (IES Suárez de Figueroa), con el objetivo de centralizar los datos recolectados en los huertos escolares e invernaderos para realizar estudios y análisis prácticos sobre agricultura sostenible y gestión tecnológica de cultivos. Cursos involucrados: FP de Jardinería: encargados del cuidado del huerto, control de cultivos y aplicación de técnicas de jardinería sostenible.</string>
+    <string name="informaci_n_del_proyecto">INFORMACIÓN DEL PROYECTO</string>
+    <string name="icono_sensor">icono sensor</string>
+    <string name="nombre_sensor">Nombre Sensor</string>
+    <string name="valor">Valor</string>
+    <string name="escoge_un_centro">Escoge un centro</string>
+    <string name="realizado_por_marcos_garc_a_guerrero">ⓒ Realizado por Marcos García Guerrero</string>
+    <string name="estaci_n_meteorol_gica_arroyo_harnina">Estación Meteorológica Arroyo Harnina</string>
+    <string name="galer_a_de_im_genes">Galería de Imágenes</string>
+    <string name="imagen_1">Imagen 1</string>
+    <string name="imagen_3">Imagen 3</string>
+    <string name="imagen_2">Imagen 2</string>
+    <string name="fp_de_dam_desarrollo_de_aplicaciones_multiplataforma_responsables_del_desarrollo_y_mantenimiento_de_la_aplicaci_n_gesti_n_de_bases_de_datos_an_lisis_de_los_datos_de_sensores_y_creaci_n_de_herramientas_para_la_monitorizaci_n_de_cultivos_objetivos_del_proyecto_centralizar_datos_de_los_huertos_y_sensores_temperatura_humedad_riego_calidad_del_suelo_entre_otros_realizar_estudios_y_an_lisis_que_permitan_optimizar_recursos_como_agua_y_fertilizantes_fomentar_la_sostenibilidad_ambiental_mediante_t_cnicas_de_cultivo_eficientes_y_tecnol_gicamente_apoyadas_integrar_formaci_n_pr_ctica_y_tecnol_gica_entre_los_estudiantes_de_jardiner_a_y_desarrollo_de_aplicaciones">FP de DAM (Desarrollo de Aplicaciones Multiplataforma): responsables del desarrollo y mantenimiento de la aplicación, gestión de bases de datos, análisis de los datos de sensores y creación de herramientas para la monitorización de cultivos. Objetivos del proyecto: Centralizar datos de los huertos y sensores (temperatura, humedad, riego, calidad del suelo, entre otros). Realizar estudios y análisis que permitan optimizar recursos como agua y fertilizantes. Fomentar la sostenibilidad ambiental mediante técnicas de cultivo eficientes y tecnológicamente apoyadas. Integrar formación práctica y tecnológica entre los estudiantes de jardinería y desarrollo de aplicaciones.</string>
+    <string name="estaci_n_meteorol_gica_su_rez_figueroa">Estación Meteorológica Suárez Figueroa</string>
+    <string name="ies_su_rez_de_figueroa">IES SUÁREZ DE FIGUEROA</string>
+
 
 </resources>

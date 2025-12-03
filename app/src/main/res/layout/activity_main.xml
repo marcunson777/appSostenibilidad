@@ -8,6 +8,7 @@
     android:layout_height="match_parent"
     tools:context=".MainActivity">
 
+    <!-- Imagen de fondo -->
     <ImageView
         android:id="@+id/backgroundImage"
         android:layout_width="0dp"
@@ -61,29 +62,12 @@
             android:gravity="center_horizontal"
             android:padding="24dp">
 
-            <androidx.cardview.widget.CardView
-                android:layout_width="216dp"
-                android:layout_height="186dp"
-                android:layout_marginBottom="16dp"
-                android:cardCornerRadius="16dp"
-                android:cardElevation="8dp"
-                app:cardBackgroundColor="@android:color/white">
-
-                <ImageView
-                    android:id="@+id/imageView"
-                    android:layout_width="match_parent"
-                    android:layout_height="match_parent"
-                    android:contentDescription="@string/imagen"
-                    android:scaleType="centerInside"
-                    app:srcCompat="@mipmap/logo_foreground" />
-            </androidx.cardview.widget.CardView>
-
-            <!-- Texto principal -->
             <TextView
-                android:id="@+id/textView"
-                android:layout_width="match_parent"
+                android:id="@+id/textView14"
+                android:layout_width="385dp"
                 android:layout_height="wrap_content"
                 android:fontFamily="@font/agbalumo"
+                android:gravity="center"
                 android:lineSpacingExtra="6dp"
                 android:padding="16dp"
                 android:shadowColor="#80000000"
@@ -93,12 +77,47 @@
                 android:text="@string/primerTexto"
                 android:textAlignment="center"
                 android:textColor="@android:color/white"
-                android:textSize="32sp" />
+                android:textSize="28sp" />
+
+            <ImageView
+                android:id="@+id/imageView"
+                android:layout_width="220dp"
+                android:layout_height="180dp"
+                android:contentDescription="@string/imagen"
+                android:scaleType="centerInside"
+                app:srcCompat="@mipmap/logo_foreground"
+                android:layout_marginBottom="16dp"/>
+
+            <TextView
+                android:id="@+id/textView13"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/realizado_por_marcos_garc_a_guerrero"
+                android:textAlignment="center"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:layout_marginBottom="24dp"/>
+
+            <TextView
+                android:id="@+id/textView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/agbalumo"
+                android:gravity="center"
+                android:lineSpacingExtra="6dp"
+                android:padding="16dp"
+                android:shadowColor="#80000000"
+                android:shadowDx="2"
+                android:shadowDy="2"
+                android:shadowRadius="4"
+                android:text="@string/escoge_un_centro"
+                android:textAlignment="center"
+                android:textColor="@android:color/white"
+                android:textSize="28sp" />
 
         </LinearLayout>
     </ScrollView>
 
-    <!-- Bottom Navigation -->
     <com.google.android.material.bottomnavigation.BottomNavigationView
         android:id="@+id/navHarninaPantalla"
         android:layout_width="0dp"
@@ -113,5 +132,4 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:menu="@menu/menunavigation"/>
-
 </androidx.constraintlayout.widget.ConstraintLayout>

@@ -9,5 +9,9 @@
     <item
         android:id="@+id/sobreNosotros"
         android:icon="@mipmap/info_foreground"
-        android:title="Sobre nosotros" />
+        android:title="@string/sobre_nosotros" />
+    <item
+        android:id="@+id/estacion"
+        android:icon="@mipmap/estacionlogo_foreground"
+        android:title="Estación M." />
 </menu>

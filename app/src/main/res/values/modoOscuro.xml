@@ -1,0 +1,10 @@
+<resources>
+    <!-- Textos y fondos -->
+    <color name="app_black">#FFFFFFFF</color> <!-- texto claro en modo oscuro -->
+    <color name="app_white">#121212</color>   <!-- fondo general oscuro -->
+
+    <!-- Colores principales adaptados -->
+    <color name="app_verdeOscuro">#145A43</color>
+    <color name="app_gris">#2E3C36</color>
+    <color name="app_grisVerdoso">#4F635E</color>
+</resources>

@@ -9,7 +9,7 @@ public class Sensor {
     public Sensor(String entityId, String name) {
         this.entityId = entityId;
         this.name = name;
-        this.state = "?";
+        this.state = "Cargando…";
         this.unit = "";
     }
 
